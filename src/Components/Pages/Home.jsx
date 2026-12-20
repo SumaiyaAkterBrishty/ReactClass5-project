@@ -1,11 +1,21 @@
+
 import React from 'react'
+import { Link } from 'react-router-dom'
+import Container from '../Container'
 
 const Home = () => {
   return (
     <>
+      <h1 className='bg-emerald-600 text-white text-2xl h-[100px] text-center'>
+        Home Page
+      </h1>
 
-    <h1 className='bg-meron-600 text-white-700 text-2xl h-[100px] m-auto'>Home</h1>
-      
+      <Container>
+        <div className="flex justify-center items-center gap-8 py-10">
+          <Link to="/">Home</Link>
+          <Link to="/product">Product</Link>
+        </div>
+      </Container>
     </>
   )
 }
